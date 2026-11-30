@@ -207,6 +207,8 @@ html.cursor-live .cur-ring,html.cursor-live .cur-dot{opacity:1}
 .b-h{display:block; font-family:"Caveat",cursive; font-weight:600; font-size:1.875rem; color:var(--blue); margin:0 0 0.5rem}
 .b-p{display:block; margin:0 0 0.75rem; font-size:1rem}
 .b-tag{display:block; font-size:0.875rem; color:var(--ink-2); margin-top:0.625rem}
+.b-lbl{display:block; font-family:"IBM Plex Mono",monospace; font-size:0.6875rem; color:var(--ink-2); margin:0 0 0.25rem}
+.b-stack{display:block; font-family:"IBM Plex Mono",monospace; font-size:0.75rem; line-height:1.55; color:var(--ink); margin:0 0 0.875rem}
 
 /* Filters */
 .filter-bar{padding:6.875rem 0 0}
@@ -328,13 +330,13 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
         <div class="field"><span class="f-label mono">Lab</span><span class="f-val">noon, Dubai</span></div>
         <div class="field"><span class="f-label mono">Period</span><span class="f-val">May 2024 &ndash; now</span></div>
       </div>
-      <div class="field"><span class="f-label mono">Subject</span><p class="hero-lede">I take LLM agents and recommenders from a messy problem to production, for millions of shoppers.</p></div>
-      <p class="hero-proof"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M2 22 C 12 21, 24 15, 32 5 M24 4 L33 4 L33 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>replaced Google's recommendations in 7 markets / +39% add-to-cart (FBT) / spearheaded NORA</p>
+      <div class="field"><span class="f-label mono">Subject</span><p class="hero-lede">I build recommenders and LLM agents at noon and take them from first analysis to A/B-tested production.</p></div>
+      <p class="hero-proof"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M2 22 C 12 21, 24 15, 32 5 M24 4 L33 4 L33 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>replaced Google's recs in 7 markets / $800K+ a year saved / +39% add-to-cart</p>
       <span class="stamp-big" id="stampBig">17 entries / 15 shipped</span>
     </div>
   </div>
   <div class="hero-cue hand" aria-hidden="true"><span class="cue-in">
-    scroll slowly
+    17 projects below
     <svg viewBox="0 0 22 36"><path d="M11 2 C 8 12, 14 20, 11 31 M4 24 L11 33 L18 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </span></div>
 </header>
@@ -344,17 +346,17 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
     <div class="loop-stage" id="loopStage">
       <div class="wrap loop-grid">
         <div class="loop-copy">
-          <h2 id="loopH" class="display h-lg"><span class="ln"><span>Every project</span></span><span class="ln"><span>runs the same loop.</span></span></h2>
-          <p class="fade">I own all of it: the data science, the backend, the frontend and the rollout. Then I go round again, bigger.</p>
+          <h2 id="loopH" class="display h-lg"><span class="ln"><span>From problem</span></span><span class="ln"><span>to A/B test.</span></span></h2>
+          <p class="fade">I scope the problem with the business, build the model, ship it behind an API and prove it in an A/B test. Then I run it in production and take on a bigger problem.</p>
         </div>
         <figure class="loop-fig"><figcaption class="mono">Fig. 0. Method</figcaption>
-        <svg class="loop-svg" id="loopSvg" viewBox="0 0 560 400" role="img" aria-label="The loop: a messy problem, then a model, then a service, then people use it, and what they do feeds the next problem."></svg></figure>
+        <svg class="loop-svg" id="loopSvg" viewBox="0 0 560 400" role="img" aria-label="The loop: a business problem, then a model, then a service, then an A/B test, and what it shows feeds the next problem."></svg></figure>
       </div>
     </div>
   </section>
 
   <div class="wrap filter-bar" id="journey">
-    <h2 class="display h-lg"><span class="ln"><span>The journey,</span></span><span class="ln"><span>chapter by chapter.</span></span></h2>
+    <h2 class="display h-lg"><span class="ln"><span>What I built,</span></span><span class="ln"><span>role by role.</span></span></h2>
     <div class="filters" role="group" aria-label="Filter projects by area" id="filters"></div>
   </div>
   <div id="chapters"></div>
@@ -362,7 +364,7 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
   <section class="sec" id="impact" aria-labelledby="impactH">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="impactH" class="display h-lg"><span class="ln"><span>What moved.</span></span></h2>
+        <h2 id="impactH" class="display h-lg"><span class="ln"><span>Results.</span></span></h2>
         <span class="aside fade"><svg viewBox="0 0 44 34" aria-hidden="true"><path d="M40 4 C 30 8, 14 14, 6 28 M5 18 L5 29 L15 29" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>relative lifts only,<br>the big numbers stay private</span>
       </div>
       <div class="chart-card fade" data-rough="rect" data-fill="paper" data-fs="solid" data-sw="1.4">
@@ -373,7 +375,7 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
           </div>
           <svg id="liftSvg" role="img" aria-label="Bar chart of percentage lifts. The same values are in the table view."></svg>
           <table class="alt" id="liftTable" hidden><thead><tr><th scope="col">Project</th><th scope="col">Metric</th><th scope="col">Lift</th></tr></thead><tbody></tbody></table>
-          <p class="chart-note">Not on the chart: Turing cut daily production errors by ~90% on an onboarded repo, personalised push notifications tripled engagement, and review summaries cut return rates by 2%.</p>
+          <p class="chart-note">Not on the chart: Turing cut daily production errors by ~90% on its first onboarded repo, personalised push notifications tripled engagement, and review summaries lifted NMV by 1%.</p>
         </div>
       </div>
     </div>
@@ -384,7 +386,7 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
     <div class="wrap">
       <div class="sec-head">
         <h2 id="scopeH" class="display h-lg"><span class="ln"><span>How the scope grew.</span></span></h2>
-        <p class="fade">Keep scrolling to move through the years, or pick one. Filled means owned end to end.</p>
+        <p class="fade">Keep scrolling to move through the years, or pick one. Filled means I owned it.</p>
       </div>
     </div>
       <div class="wrap scope-grid">
@@ -399,7 +401,7 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
   </section>
 
   <section class="sec" id="toolbox" aria-labelledby="toolH">
-    <div class="wrap"><div class="sec-head"><h2 id="toolH" class="display h-lg"><span class="ln"><span>In the toolbox.</span></span></h2></div></div>
+    <div class="wrap"><div class="sec-head"><h2 id="toolH" class="display h-lg"><span class="ln"><span>Tools I use.</span></span></h2></div></div>
     <div class="marquee"><div class="track" id="track"></div></div>
   </section>
 
@@ -407,8 +409,8 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
     <svg class="plane-path" id="planePath" aria-hidden="true"></svg>
     <svg class="plane" id="plane" viewBox="0 0 58 42" aria-hidden="true"><path d="M2 21 L56 3 L42 39 L29 26 Z M29 26 L56 3" style="fill:var(--paper); stroke:var(--ink)" stroke-width="2" stroke-linejoin="round"/></svg>
     <div class="wrap">
-      <h2 id="helloH" class="display h-xl"><span class="ln"><span>Let's build</span></span><span class="ln"><span>something</span></span><span class="ln"><span>that ships.</span></span></h2>
-      <p class="hello-copy fade">Open to AI Engineer and Forward Deployed Engineer roles. Based in Dubai, UAE. Write to <a href="mailto:mukulshingwani@gmail.com">mukulshingwani@gmail.com</a>.</p>
+      <h2 id="helloH" class="display h-xl"><span class="ln"><span>Hiring for</span></span><span class="ln"><span>applied ML or</span></span><span class="ln"><span>AI engineering?</span></span></h2>
+      <p class="hello-copy fade">Open to Senior Data Scientist, AI Engineer and Forward Deployed Engineer roles. Based in Dubai, UAE. Write to <a href="mailto:mukulshingwani@gmail.com">mukulshingwani@gmail.com</a>.</p>
       <div class="actions">
         <a class="rbtn" data-rough="rect" data-fill="hl" data-fs="solid" data-sw="1.6" data-mag href="mailto:mukulshingwani@gmail.com"><span>Email me</span></a>
         <a class="rbtn" data-rough="rect" data-sw="1.6" data-mag href="https://www.linkedin.com/in/mukul-shingwani-536432204/" rel="noopener"><span>LinkedIn</span></a>
@@ -417,13 +419,12 @@ html.rm .hero-front{position:relative; inset:auto; min-height:100svh}
       </div>
       <div class="field-row sign">
         <div class="field"><span class="f-label mono">Recorded by</span><span class="f-val">Mukul Shingwani</span></div>
-        <div class="field"><span class="f-label mono">Witnessed by</span><span class="f-val">you?</span></div>
         <div class="field"><span class="f-label mono">Date</span><span class="f-val" id="today"></span></div>
       </div>
     </div>
   </section>
 </main>
-<footer class="wrap">B.Tech in AI and Data Science, IIT Jodhpur, department rank 1. Logged by hand. No tracking.</footer>
+<footer class="wrap">B.Tech in AI and Data Science, IIT Jodhpur, department rank 1. Granted patent: textile material detection with deep learning and spectroscopy.</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -454,7 +455,7 @@ const areaOf = id => AREAS.find(a => a.id === id);
 const CHAPTERS = [
   { id:"assoc", best:"3x engagement", num:"01", title:["Associate","Data Scientist"], when:"May 2024 – Mar 2025, Gurugram", line:"First models in production: recommendations and GenAI notifications.", card:"n-yellow",
     scene:[ {i:"bell",x:24,y:30,s:150,d:1.2,f:"n-orange",r:-10}, {i:"cart",x:66,y:26,s:170,d:.7,f:"n-blue",r:6}, {i:"plate",x:38,y:74,s:140,d:.9,f:"n-green",r:-4}, {i:"bars",x:78,y:70,s:130,d:1.4,f:"n-pink",r:8} ] },
-  { id:"ds1", best:"+39% add-to-cart", num:"02", up:true, title:["Data","Scientist I"], when:"Mar 2025 – Jan 2026, Gurugram", line:"GenAI goes live: chat, reviews and recommendations for every shopper.", card:"n-blue",
+  { id:"ds1", best:"+39% add-to-cart", num:"02", up:true, title:["Data","Scientist"], when:"Mar 2025 – Jan 2026, Gurugram", line:"GenAI goes live: chat, reviews and recommendations for every shopper.", card:"n-blue",
     scene:[ {i:"chat",x:30,y:30,s:170,d:1,f:"n-yellow",r:-6}, {i:"star",x:72,y:22,s:120,d:1.5,f:"n-yellow",r:12}, {i:"shield",x:68,y:68,s:150,d:.8,f:"n-green",r:5}, {i:"link",x:28,y:74,s:140,d:1.2,f:"n-pink",r:-8} ] },
   { id:"senior", best:"+17% CTR vs Google", num:"03", up:true, title:["Senior","Data Scientist"], when:"Jan 2026 – now, Dubai", line:"Agents and platforms other teams build on: NORA, Turing, Polaris.", card:"n-green",
     scene:[ {i:"pin",x:30,y:30,s:160,d:1,f:"n-pink",r:-5}, {i:"nodes",x:72,y:28,s:160,d:1.4,f:"n-violet",r:6}, {i:"building",x:30,y:74,s:150,d:.8,f:"n-blue",r:-3}, {i:"cards",x:72,y:72,s:150,d:1.2,f:"n-yellow",r:7} ] }
@@ -463,57 +464,72 @@ const CHAPTERS = [
 const PROJECTS = [
   { ch:"assoc", when:"2024", title:"Order Again", area:"Recommendations", status:"live",
     what:"Suggests what you are likely to buy again, right in the cart.", out:"+12% CTR on cart pages",
-    part:"Built the Order Again recommender and proved it in an A/B test against the previous logic." },
+    part:"Built the recommender on a Poisson–Gamma repurchase model (the Amazon “Buy It Again” approach), smoothed toward each category's repurchase rate, and proved it in an A/B test: +12% CTR on cart pages.",
+    stack:"Poisson–Gamma model · BigQuery SQL · Dagman" },
   { ch:"assoc", when:"2024", title:"Personalised push notifications", area:"GenAI and LLMs", status:"live",
     what:"Writes each shopper a notification that fits them.", out:"3x engagement",
-    part:"Engineered a GenAI-driven system that sends personalised notifications at scale." },
+    part:"Engineered a GenAI system that writes each notification from the shopper's recently viewed products, in English or Arabic: engagement up from 0.5% to 1.5%.",
+    stack:"Gemini · BigQuery ML · Dagman" },
   { ch:"assoc", when:"2024", title:"noon Food recommendations", area:"Recommendations", status:"live",
-    what:"Personalised recommendations for noon Food users.", out:"Personalised discovery on noon Food",
-    part:"Developed the hybrid recommendation engine behind personalised discovery on noon Food." },
+    what:"Personalised recommendations for noon Food users.", out:"Hybrid recommendations live on noon Food",
+    part:"Developed the hybrid engine: ALS collaborative filtering on user × dish, cuisine and time-of-day signals, blended with food-domain sentence embeddings for dish similarity.",
+    stack:"ALS · Sentence Transformers · FAISS · PyTorch" },
   { ch:"assoc", when:"2025", title:"Experimentation pipelines", area:"Analytics", status:"live",
-    what:"A/B testing, pre-post analysis and burn estimation for business teams.", out:"Faster decisions across units",
-    part:"Developed the experimentation pipelines that business units use for real-time decisions." },
+    what:"A/B testing, pre-post analysis and burn estimation for business teams.", out:"Used by business teams for A/B readouts",
+    part:"Developed the experimentation pipelines that business units use for real-time decisions: A/B readouts, pre-post analysis and burn estimation.",
+    stack:"SQL · BigQuery" },
 
   { ch:"ds1", when:"2025", title:"Product-page chatbot", area:"GenAI and LLMs", status:"live",
-    what:"noon's first in-house chatbot, answering shopper questions on product pages.", out:"Foundation for NORA",
-    part:"Spearheaded it end to end: a scalable, cost-effective pipeline that laid the foundation for platform-wide conversational commerce." },
+    what:"noon's first in-house chatbot, answering shopper questions on product pages.", out:"Grew into NORA, noon's shopping assistant",
+    part:"Built it: shopper questions are matched to each SKU's FAQs with embeddings in English and Arabic, with an LLM + web-search fallback. Picked the model from a 6-LLM bake-off on 376 cases. Laid the foundation for NORA.",
+    stack:"MiniLM embeddings · GPT-4.1 · Gemini Flash-Lite · LLM-as-judge evals" },
   { ch:"ds1", when:"2025", title:"Frequently Bought Together", area:"Recommendations", status:"live",
     what:"Suggests what goes with the product you are viewing. Replaced Google's API.", out:"+39% add-to-cart",
-    part:"Implemented the in-house engine and proved it in an A/B test: +81% impressions, +52% PDP views, +39% add-to-cart, +11% items per order. Live for every user on noon and Supermall." },
+    part:"Implemented the in-house engine: co-purchase, co-add-to-cart and co-view scoring, with an LLM gate that keeps only complementary categories. A/B test: +81% impressions, +52% PDP views, +39% add-to-cart, +11% items per order; $75K+/yr saved.",
+    stack:"Co-occurrence scoring · Gemini (BigQuery ML) · Empirical Bayes · Dagman" },
   { ch:"ds1", when:"2025", title:"GenAI review moderation", area:"GenAI and LLMs", status:"live",
     what:"Approves or rejects customer reviews automatically.", out:"100x less manual review time",
-    part:"Built the automated moderation system: +30% approval rate and +22% SKU coverage." },
+    part:"Built the automated moderation system: a cascade of risk rules, a decision cache and a profanity filter, ending in multimodal Gemini that reads text and photos in English and Arabic. +30% approval rate, +22% SKU coverage, $500K+/yr saved.",
+    stack:"Gemini on Vertex AI · structured output · multimodal" },
   { ch:"ds1", when:"2025", title:"Review summaries", area:"GenAI and LLMs", status:"live",
-    what:"One short summary of what buyers say about a product.", out:"−2% returns, +1% NMV",
-    part:"Deployed LLM review summaries for 100% of users. Shoppers decide with less reading: 7% fewer individual review views, 2% fewer returns." },
+    what:"One short summary of what buyers say about a product.", out:"+1% NMV, 7% fewer review views",
+    part:"Deployed LLM review summaries for 100% of users, with the model picked by LLM-as-judge evals. Shoppers decide with less reading: 7% fewer individual review views and +1% NMV.",
+    stack:"Gemini · BigQuery ML · LLM-as-judge evals" },
   { ch:"ds1", when:"2025", title:"Search relevancy interface", area:"Analytics", status:"live",
-    what:"Shows category managers keyword gaps and ranking or assortment issues.", out:"Clear GMV opportunities",
+    what:"Shows category managers keyword gaps and ranking or assortment issues.", out:"Brand and SKU expansion lists for category managers",
     part:"Designed the interface that turns search gaps into actionable brand and SKU expansion lists." },
 
   { ch:"senior", when:"2026", title:"NORA shopping assistant", area:"Agents", status:"live",
-    what:"One assistant that understands what you want and routes you across noon, Minutes and Food, in English and Arabic.", out:"p90 under 7 s, 4% adoption",
-    part:"Spearheaded noon's first platform-wide conversational shopping assistant: a multi-agent system with specialised agents for intent routing, comparison, deep dives and reorders." },
-  { ch:"senior", when:"2026", title:"Seal detection", area:"Applied AI", status:"built",
-    what:"Checks products for any signs of tampering.", out:"Built with logistics teams",
-    part:"Developed the seal detection system with noon's logistics teams (LMS and AFS)." },
+    what:"One assistant that understands what you want and routes you across noon, Minutes and Food, in English and Arabic.", out:"4% of shoppers who saw it used it; p90 under 7 s",
+    part:"Led noon's first platform-wide conversational shopping assistant: a multi-agent system that searches noon, Minutes and Food in parallel, with agents for comparison, deep dives and reorders. Intent router distilled to a small model at 97.6% accuracy; prompt-injection guards in English and Arabic.",
+    stack:"LangGraph · GPT-5.4 · SetFit · LLM-as-judge evals" },
+  { ch:"senior", when:"2026", title:"Seal tamper detection", area:"Applied AI", status:"live",
+    what:"Checks whether the seal on a product has been tampered with, so fraud against noon is caught before it costs money.", out:"In use by AFS and QC teams to stop fraud",
+    part:"Developed the model that tells whether a product's seal is intact or tampered with, now used by noon's AFS and QC teams to flag fraud." },
   { ch:"senior", when:"2026", title:"CAV and MFB recommenders", area:"Recommendations", status:"live",
     what:"“Customers Also Viewed” and “More from Brands”, built from scratch. Replaced Google Recommendations AI in 7 markets.", out:"+11% CTR, +6% carousel GMV (CAV), +17% CTR (MFB)",
-    part:"Built both in-house from scratch and beat Google in live A/B tests, while cutting the vendor cost." },
+    part:"Built both from scratch: BPR matrix factorization + co-visitation retrieval on FAISS, then LightGBM LambdaRank re-ranking on a CTR + GMV blend. Beat Google in live A/B tests in 7 markets and saved $250K+/yr.",
+    stack:"PyTorch · FAISS · LightGBM LambdaRank · BigQuery · Dagman" },
   { ch:"senior", when:"2026", title:"AI features for UGC", area:"GenAI and LLMs", status:"live",
-    what:"“Craft my review” drafts a review from pros and cons a verified buyer taps. AI review tags surface themes like battery life, each backed by real reviews.", out:"\u201cCraft my review\u201d live for half of users",
-    part:"Shipped for the UGC squad, from data science to backend." },
+    what:"“Craft my review” drafts a review from pros and cons a verified buyer taps. AI review tags surface themes like battery life, each backed by real reviews.", out:"More reviews: buyers tap pros and cons instead of typing",
+    part:"Shipped for the UGC squad, from data science to backend. Pros and cons are pre-generated per SKU with the Gemini Batch API; drafts are grounded in catalog data behind a verified-purchase gate. Tags come from a generator + LLM-as-judge pass over each product's top 500 reviews.",
+    stack:"Gemini on Vertex AI · Batch API · structured output · LLM-as-judge" },
   { ch:"senior", when:"2026", title:"Turing", area:"Agents", status:"live",
-    what:"noon's autonomous multi-agent engineering tool. Agents triage every production error, find the root cause, write the fix plus a test that proves it, and open a ready-to-merge PR.", out:"~90% fewer daily errors on an onboarded repo in a month",
-    part:"Co-built Turing. It reworks its own PRs until CI passes, answers reviewer comments, and routes issues outside its scope to the owning team. Engineers review fixes instead of chasing bugs." },
-  { ch:"senior", when:"2026", title:"Polaris", area:"Platforms", status:"live",
-    what:"noon's address-intelligence platform and a one-stop solution for all 5 marketplaces, mapping every delivery from zone to doorstep.", out:"One view across all 5 marketplaces",
-    part:"Built and shipped end to end, from design to backend and frontend. Shows leadership and ops where and why deliveries go late or fail, tracks trends at multiple levels, and turns fixes from guesswork into evidence." },
+    what:"noon's internal autonomous multi-agent engineering tool. Agents triage every production error, find the root cause, write the fix plus a test that proves it, and open a ready-to-merge PR.", out:"~90% fewer daily errors on its first onboarded repo, in a month",
+    part:"Built everything except the GKE setup: Sentry triage, the agent pipeline, reviewer replies and evals. Every fix ships with a test that fails before and passes after; it reworks its own PRs until CI passes and learns from past fixes. Under $1 per PR.",
+    stack:"OpenHands · Gemini · Cloud Run · Pub/Sub · GKE · Sentry" },
+  { ch:"senior", when:"2026", title:"Polaris", area:"Platforms", status:"wip",
+    what:"noon's address-intelligence platform and a one-stop solution for all 5 marketplaces, mapping every delivery from zone to doorstep.", out:"In early adoption across all 5 marketplaces",
+    part:"Designed and built it: H3 geo-indexing, addresses placed from rider GPS, and z-score alerts against a 28-day baseline. Shows leadership and ops where and why deliveries go late or fail, from country down to a single order.",
+    stack:"FastAPI · MySQL · H3 · Shapely · React · deck.gl · MapLibre · Dagman" },
   { ch:"senior", when:"2026", title:"Minutes search guard", area:"GenAI and LLMs", status:"live",
     what:"Keeps irrelevant quick-commerce products out of top search slots.", out:"Idea to production in 10 days",
-    part:"Built and shipped across the UAE and KSA, with guards that stop it from hiding the right products." },
+    part:"Built and shipped across the UAE and KSA: an LLM labels each query–product pair as exact, substitute, complement or irrelevant (about 2.9M pairs), served from Bigtable, with guards that stop it from hiding the right products.",
+    stack:"TypeSafe JEV · Bigtable · Pub/Sub" },
   { ch:"senior", when:"2026", title:"Central Address Service", area:"Platforms", status:"wip",
-    what:"One shared source of truth that tells every delivery fleet exactly where to send the rider: the right building, entrance, parking and door photos.", out:"Right building 91% vs 33% in pilot",
-    part:"Building it to learn from deliveries across all fleets instead of trusting the customer's pin, and to keep customer and rider data private by design." }
+    what:"One shared source of truth that tells every delivery fleet exactly where to send the rider: the right building, entrance and door photos.", out:"3x fewer wrong-building sends in blind review",
+    part:"Architected it to learn from deliveries across all fleets instead of trusting the customer's pin: a nightly resolver (record linkage, rider phone traces, Gemini vision on door photos) with gated atomic publish and instant rollback, behind a 200 ms batch API. No address text is stored and photos leave only as short-lived signed links.",
+    stack:"FastAPI · MySQL spatial · Fellegi–Sunter · Gemini on Vertex AI · Dagman" }
 ];
 
 const LIFTS = [
@@ -530,9 +546,9 @@ const LIFTS = [
 ];
 
 const YEARS = [
-  { y:"2024", cap:"Models. One recommender or GenAI feature at a time." },
-  { y:"2025", cap:"Products. GenAI features shipped to every user." },
-  { y:"2026", cap:"Platforms. Systems other teams build on, end to end." }
+  { y:"2024", cap:"First models in production, one recommender or GenAI feature at a time." },
+  { y:"2025", cap:"GenAI features shipped to every noon shopper." },
+  { y:"2026", cap:"Agents and platforms that other teams build on." }
 ];
 const CAPS = [
   { n:"Recommender systems", x:24, y:16, lv:["core","core","core"] },
@@ -540,11 +556,11 @@ const CAPS = [
   { n:"Multi-agent systems", x:86, y:26, lv:["none","some","core"] },
   { n:"Data pipelines", x:24, y:56, lv:["some","core","core"] },
   { n:"Backend and APIs", x:56, y:48, lv:["none","some","core"] },
-  { n:"Frontend and product design", x:86, y:72, lv:["none","none","core"] },
-  { n:"Owning outcomes with stakeholders", x:46, y:88, lv:["some","some","core"] }
+  { n:"LLM evaluation", x:86, y:72, lv:["none","some","core"] },
+  { n:"A/B testing", x:46, y:88, lv:["core","core","core"] }
 ];
-const LV = { core:"owned end to end", some:"helped build", none:"not yet" };
-const TOOLS = ["Agentic AI","MCP","LLM applications","Multi-agent systems","RAG","LLM evaluation","Recommender systems","Learning to rank","A/B testing","Python","SQL","FastAPI","BigQuery","MySQL","Kubernetes","Cloud Run","Pub/Sub","Gemini","OpenAI","LangGraph","Vertex AI","React","TypeScript","Maps and geospatial"];
+const LV = { core:"owned", some:"helped build", none:"not yet" };
+const TOOLS = ["MCP","LLM applications","Multi-agent systems","Model distillation","PyTorch","LightGBM","FAISS","RAG","LLM evaluation","Recommender systems","Learning to rank","A/B testing","Python","SQL","FastAPI","BigQuery","MySQL","Kubernetes","Cloud Run","Pub/Sub","Gemini","OpenAI","LangGraph","Vertex AI","React","TypeScript","Maps and geospatial"];
 
 document.getElementById("today").textContent = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 document.getElementById("stampBig").textContent = `${PROJECTS.length} entries / ${PROJECTS.filter(p => p.status === "live").length} shipped`;
@@ -656,10 +672,10 @@ const loopParts = [];
 (() => {
   const rc = rough.svg(loopSvg);
   const boxes = [
-    { x:20, y:28, w:220, h:80, label:"a messy problem", fill:"n-yellow", seed:11 },
+    { x:20, y:28, w:220, h:80, label:"a business problem", fill:"n-yellow", seed:11 },
     { x:330, y:28, w:210, h:80, label:"a model", fill:"n-blue", seed:12 },
     { x:330, y:240, w:210, h:80, label:"a service", fill:"n-green", seed:13 },
-    { x:20, y:240, w:220, h:80, label:"people use it", fill:"n-pink", seed:14 }
+    { x:20, y:240, w:220, h:80, label:"an A/B test", fill:"n-pink", seed:14 }
   ];
   const arrows = [
     [[246, 60], [286, 42], [324, 62]], [[444, 114], [468, 176], [444, 234]],
@@ -684,7 +700,7 @@ const loopParts = [];
   const cap = document.createElementNS(NS, "g");
   cap.appendChild(rc.curve([[120, 376], [280, 388], [450, 372]], { stroke: v("blue"), strokeWidth: 2, roughness: .4, seed: 31 }));
   cssify(cap);
-  svgText(cap, 284, 360, "data science, backend, frontend, rollout", 23 * (LS > 1 ? 1.1 : 1), "middle", "blue");
+  svgText(cap, 284, 360, "data science, backend, rollout", 23 * (LS > 1 ? 1.1 : 1), "middle", "blue");
   loopSvg.appendChild(cap); loopParts.push({ g: cap, kind: "cap" });
 })();
 
@@ -731,7 +747,7 @@ const chapterEls = CHAPTERS.map(c => {
             <span class="n-foot"><span class="flip-hint"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M3 9 C 3 3, 15 1, 18 7 M18 2 L18 8 L12 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>turn over for my part</span>${stamp}</span>
           </span>
           <span class="face back" data-rough="rect" data-fill="paper" data-fs="solid" data-sw="1.4">
-            <span><span class="b-h">My part</span><span class="b-p">${p.part}</span></span>
+            <span><span class="b-h">My part</span><span class="b-p">${p.part}</span>${p.stack ? `<span class="b-lbl">Built with</span><span class="b-stack">${p.stack}</span>` : ""}</span>
             <span class="n-label">Result</span><span class="n-out">${p.out}</span>
             <span class="b-tag">${code}</span>
           </span>
@@ -739,7 +755,7 @@ const chapterEls = CHAPTERS.map(c => {
       </button>
       <p class="sr" aria-live="polite"></p>`;
     const btn = li.querySelector(".note"), live = li.querySelector("p.sr");
-    btn.addEventListener("click", () => { const on = btn.classList.toggle("flipped"); btn.setAttribute("aria-pressed", on); live.textContent = on ? `My part: ${p.part}` : ""; });
+    btn.addEventListener("click", () => { const on = btn.classList.toggle("flipped"); btn.setAttribute("aria-pressed", on); live.textContent = on ? `My part: ${p.part}${p.stack ? ` Built with: ${p.stack}.` : ""}` : ""; });
     if (FINE && !REDUCE){
       const rx = gsap.quickTo(btn, "rotationX", { duration: .8, ease: "power3.out" }), ry = gsap.quickTo(btn, "rotationY", { duration: .8, ease: "power3.out" });
       gsap.set(btn, { transformPerspective: 900 });
@@ -1040,7 +1056,7 @@ function buildMotion(){
   // The loop draws itself with the scroll
   lineReveal(document.querySelector(".loop-copy"), { scrollTrigger: { trigger: "#loopStage", start: "top 75%" } });
   gsap.from(".loop-copy .fade", { opacity: 0, y: 24, stagger: .15, duration: 1.2, ease: "power3.out", scrollTrigger: { trigger: "#loopStage", start: "top 55%" } });
-  const loopTl = gsap.timeline({ scrollTrigger: { trigger: "#loopStage", start: "top top", end: DESK() ? "+=140%" : "+=110%", scrub: .6, pin: true } });
+  const loopTl = gsap.timeline({ scrollTrigger: { trigger: "#loopStage", start: "top top", end: DESK() ? "+=90%" : "+=70%", scrub: .6, pin: true } });
   loopParts.forEach(({ g, kind }, k) => {
     const paths = [...g.querySelectorAll("path")];
     const fills = paths.filter(p => p.style.fill && p.style.fill !== "none");
